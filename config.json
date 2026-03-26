@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "settings": {
+    "is_active": true,
+    "target_class": "SCSearchStoryNativeVideoPlayerView",
+    "long_press_duration": 0.5,
+    "show_success_alert": true
+  },
+  "strings": {
+    "success_message": "تم الحفظ في الاستوديو بنجاح ✅",
+    "error_message": "فشل الاستخراج، حاول مجدداً ❌"
+  }
+}
